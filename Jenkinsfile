@@ -11,8 +11,8 @@ pipeline {
         }
         stage('Checking Logs') {
             steps {
-                echo "Searching for 4xx and 5xx errors || true"
-                sh 'sudo grep " [45][0-9][0-9] " /var/log/apache2/access.log'
+                echo "Searching for 4xx and 5xx errors"
+                sh 'sudo grep " [45][0-9][0-9] " /var/log/apache2/access.log || true'
             }
         }
     }
